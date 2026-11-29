@@ -1775,9 +1775,8 @@ export class AppComponent implements OnInit, OnDestroy {
         if (sameOrNewerVersion(data.version, '4.1.7')) {
           //LOAD THE NEW FILE OBJECT
           data.indexed_image_data.forEach(el => {
-            const repeated_image = images_to_load.find(repeat_el => repeat_el.ref === el.ref);
             const to_load = { id: el.id, ref: el.ref, data: { colors: el.colors, color_mapping: el.color_mapping } };
-            if (repeated_image === undefined) images_to_load.push(to_load);
+            images_to_load.push(to_load);
           })
 
         } else {
@@ -1806,7 +1805,7 @@ export class AppComponent implements OnInit, OnDestroy {
 
 
 
-
+      console.log('images_to_load', images_to_load);
       await this.media.loadMediaFromFileLoad(images_to_load ?? []);
 
       const correctedOps = await this.tree.replaceOutdatedOps(data.ops ?? []);
