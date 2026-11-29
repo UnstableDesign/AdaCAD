@@ -67,18 +67,18 @@ As we began formalizing our project governance structure, we sought the advice o
 - [Sienna Bosch](https://siennabosch.com/) - Schacht Spindle Company
 - [Vibeke Vestby](https://digitalweaving.no/) - Digital Weaving Norway
 
-<!-- ### 2027 Advisory Board Members
+### 2027 Advisory Board Members
 - [Alex McLean](https://slab.org) - Then Try This/Sheffield Pattern Club
 - [Annet Couwenberg](https://annetcouwenberg.com) - Professor Emerita, Maryland Institute College of Art
 - [Hope Wang](https://hopewang.com) - Founder + Co-director of [LMRM](https://lmrmchicago.com)
 - [Jovencio de la Paz](http://jovenciodelapaz.net/) - Associate Professor & Curricular Head of Fibers, University of Oregon
 - [Julia Wright](https://juliawright.studio) - Textile Engineer at [unspun.io](https://unspun.io), Textile Artist
-- [Kira Dominguez Hultgren](https://kiradominguezhultgren.com) - Assistant Professor, Department of Fiber and Material Studies, [School of the Art Institute of Chicago](https://saic.edu/profiles/faculty/kira-dominguez-hultgren), [Instagram](https://instagram.com/kiradominguezhultgren/)
+- [Kira Dominguez Hultgren](https://kiradominguezhultgren.com) - Assistant Professor, Department of Fiber and Material Studies, [School of the Art Institute of Chicago](https://saic.edu/profiles/faculty/kira-dominguez-hultgren), [Instagram Profile](https://instagram.com/kiradominguezhultgren/)
 - [Leah Buechley](https://handandmachine.org) - Hand and Machine Lab, University of New Mexico
 - [Marianne Fairbanks](https://mariannefairbanks.com) - Professor, Design Studies, UW Madison, [Hello Loom](https://helloloom.com)
 - [Mellanee Goodman](https://linkedin.com/in/mellanee-goodman-937409125) - Program Director, Curator and Material Specialist, Center for Craft
 - [Vibeke Vestby](https://digitalweaving.no) - Manager TC2 looms
- -->
+
 
 ## Logo Design
 
