@@ -1805,7 +1805,6 @@ export class AppComponent implements OnInit, OnDestroy {
 
 
 
-      console.log('images_to_load', images_to_load);
       await this.media.loadMediaFromFileLoad(images_to_load ?? []);
 
       const correctedOps = await this.tree.replaceOutdatedOps(data.ops ?? []);
