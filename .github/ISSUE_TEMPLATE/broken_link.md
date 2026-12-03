@@ -1,3 +1,14 @@
+---
+name: Broken Link
+about: Report a broken link so we can fix it
+title: ''
+labels: ''
+assignees: ''
+
+---
+
+
+
 # Thanks for reporting a broken link.
 
 It would be great to know the following so we can fix it: 
