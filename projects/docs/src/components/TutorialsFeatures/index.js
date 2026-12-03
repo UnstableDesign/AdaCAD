@@ -6,7 +6,7 @@ const FeatureList = [
     {
         title: 'Data Weaving',
         img: require('@site/docs/learn/tutorials/img/dataweave.013.jpeg').default,
-        url: 'data-weave',
+        url: 'data-weaving',
         description: (
             <>
                 Use data to create and manipulate drafts.
