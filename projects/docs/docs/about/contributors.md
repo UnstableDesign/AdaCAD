@@ -35,7 +35,8 @@ Additional Support for the Project has come from:
 ## Current Project Team
 
 - [Etta Sandry](https://ettasandry.com/), community building and design/language support. Inspiration behind the <OpLink name="sample_width"/> and <OpLink name = "sample_length"/> operations. 
-- [Deanna Gelosi](https://www.deannagelosi.com/), operation development and community building. Creator of the <OpLink name="gitchsatin" /> and <OpLink name="cross_section_view" /> operations.
+- [Deanna Gelosi](https://www.deannagelosi.com/), operation development and community building. 
+<!-- Creator of the <OpLink name="gitchsatin" /> and <OpLink name="cross_section_view" /> operations. -->
 - [Laura Devendorf](http://artfordorks.com/), project lead and lead developer. Creator of all operations who not attributed to anyone else. 
 - [Charlotte Bertanzetti](https://unstable.design/authors/charlotte-bertanzetti/), undergraduate research assistant and creator of the <OpLink name ="interlacing_blend" /> operation.
 - [Gabrielle Partch](https://unstable.design/authors/gabrielle-partch/), undergraduate research assistant and creator of the <OpLink name="cellular_automata" /> operation.

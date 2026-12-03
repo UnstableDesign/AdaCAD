@@ -34,7 +34,7 @@ We'll walk you through the process of creating [dataflows](../reference/glossary
 ### Drafting for Harness Looms
 <iframe width="560" height="315" src="https://www.youtube.com/embed/e9jnwJbUyKY?si=pM-_Zitc3pI1hXNu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-We'll walk you through the process of creating [dataflows](../reference/glossary/dataflow.md) that produce patterned threading sequences using the <OpLink name='warp_profile' /> operation. We'll then use the <OpLink name='make_drawdown' /> operation to combine these threadings with treadling and tieup drafts.
+We'll walk you through the process of creating [dataflows](../reference/glossary/dataflow.md) that produce patterned threading sequences using the <OpLink name='warp_profile' /> operation. We'll then use the <OpLink name='drawdown' /> operation to combine these threadings with treadling and tieup drafts.
 
 <!-- ## Office Hours
 Office hours offer you a space to come chat with the AdaCAD project team. We can help answer your question or demonstrate new techniques. There is no formal schedule, just drop in the call if/when you have a question to ask.

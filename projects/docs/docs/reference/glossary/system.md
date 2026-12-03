@@ -39,7 +39,7 @@ Several operations in AdaCAD make use of warp and weft system assignments to arr
 
 Other operations will automatically assign different warp or weft systems in their resulting drafts. For example:
 -   <OpLink name='interlace' />  will automatically assign each interlaced weft to a different weft system.  
--   <OpLink name='interlacewarps' />  will automatically assign each interlaced warp to a different warp system.  
+-   <OpLink name='interlace_warps' />  will automatically assign each interlaced warp to a different warp system.  
 -   <OpLink name='splice_in_wefts' /> will automatically assign each spliced weft to a different weft system.  
 -   <OpLink name='splice_in_warps' /> will automatically assign each spliced warp to a different warp system.  
   

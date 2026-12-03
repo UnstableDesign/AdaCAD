@@ -64,7 +64,7 @@ flowchart LR;
 
 To start,  I was interested in playing with structures kind of like Monk's belt so I created a single pick of raised and lowered heddles that I could repeat and shift in different ways. 
 
-In the first try, I used <OpLink name="sample_length" /> to alternate between the regular pattern and the inverted pattern every 12 picks (roughly corresponding to day/night values represented in my data).  I took the output from teh sample length operation and connected it to the inlet of <OpLink name="undulate_wefts" />. I don't actually remember how I assigned structures to the black and white regions, but when I wove it I got this:
+In the first try, I used <OpLink name="sample_length" /> to alternate between the regular pattern and the inverted pattern every 12 picks (roughly corresponding to day/night values represented in my data).  I took the output from teh sample length operation and connected it to the inlet of <OpLink name="undulatewefts" />. I don't actually remember how I assigned structures to the black and white regions, but when I wove it I got this:
 
 
 ![file](./img/dataweave.008.jpeg)
@@ -80,7 +80,7 @@ flowchart LR;
     F([Tabby]) --> E
 ```
 
- I felt that the first sample was too chaotic and strange to view, so decided to just repeat one input structure across 48 rows to correspond to the 48 hours represented in the data set. I took the output from this operation and connected it to the inlet of <OpLink name="undulate_wefts" /> to create a shifting pattern. Then, I interlaced the pattern rows with <OpLink name="tabby" />tabby using <OpLink name="interlace" /> to give the cloth structure while letting long floats define the pattern. I wove the pattern wefts with a thick and puffy toxic green yarn, and the tabby/binding wefts with a varigated green wool (leftover from a sock knitting project) 
+ I felt that the first sample was too chaotic and strange to view, so decided to just repeat one input structure across 48 rows to correspond to the 48 hours represented in the data set. I took the output from this operation and connected it to the inlet of <OpLink name="undulatewefts" /> to create a shifting pattern. Then, I interlaced the pattern rows with <OpLink name="tabby" />tabby using <OpLink name="interlace" /> to give the cloth structure while letting long floats define the pattern. I wove the pattern wefts with a thick and puffy toxic green yarn, and the tabby/binding wefts with a varigated green wool (leftover from a sock knitting project) 
 
 ![file](./img/dataweave.009.jpeg)
 
